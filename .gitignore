@@ -1,0 +1,5 @@
+.vscode/
+*.class
+out/
+bin/
+.DS_Store
